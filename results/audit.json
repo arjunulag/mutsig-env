@@ -1,0 +1,877 @@
+{
+  "data": {
+    "tumors": 2780,
+    "cancer_types": 37,
+    "train": 1955,
+    "test": 825,
+    "prevalence_train": {
+      "CLOCK": 0.9657289002557545,
+      "APOBEC": 0.11611253196930946,
+      "HRD": 0.1391304347826087,
+      "TOBACCO": 0.05728900255754476,
+      "UV": 0.03375959079283888,
+      "MMR": 0.015345268542199489,
+      "ROS": 0.16214833759590794,
+      "SBS17": 0.04859335038363171
+    },
+    "active_per_tumor_test": {
+      "0": 2,
+      "1": 465,
+      "2": 264,
+      "3": 87,
+      "4": 7
+    },
+    "test_positives": {
+      "CLOCK": 804,
+      "APOBEC": 110,
+      "HRD": 103,
+      "TOBACCO": 44,
+      "UV": 22,
+      "MMR": 12,
+      "ROS": 129,
+      "SBS17": 58
+    }
+  },
+  "best_constant_answer": [
+    "CLOCK"
+  ],
+  "best_constant_train_naive_f1": 0.7997271952259165,
+  "policies": {
+    "best constant answer (naive F1)": {
+      "naive_f1": 0.8104646464646464,
+      "balanced": 0.00033391609454697406,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.0,
+          "specificity": 1.0
+        }
+      }
+    },
+    "always CLOCK": {
+      "naive_f1": 0.8104646464646464,
+      "balanced": 0.00033391609454697406,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.0,
+          "specificity": 1.0
+        }
+      }
+    },
+    "everything": {
+      "naive_f1": 0.3164297520661156,
+      "balanced": 0.016825796896893987,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 1.0,
+          "specificity": 0.0
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 1.0,
+          "specificity": 0.0
+        }
+      }
+    },
+    "nothing": {
+      "naive_f1": 0.0024242424242424242,
+      "balanced": -0.03296465748593259,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.0,
+          "specificity": 1.0
+        }
+      }
+    },
+    "cancer-type prior": {
+      "naive_f1": 0.864017316017316,
+      "balanced": 0.45511671033095435,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 0.9813432835820896,
+          "specificity": 0.8095238095238095
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.4909090909090909,
+          "specificity": 0.9482517482517483
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.5631067961165048,
+          "specificity": 0.9362880886426593
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.4772727272727273,
+          "specificity": 0.9910371318822023
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 1.0,
+          "specificity": 0.987546699875467
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 0.0,
+          "specificity": 1.0
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.17829457364341086,
+          "specificity": 0.978448275862069
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.5172413793103449,
+          "specificity": 0.9908735332464146
+        }
+      }
+    },
+    "NNLS refit, plain": {
+      "naive_f1": 0.7898412698412698,
+      "balanced": 0.6887537505948752,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 0.8159203980099502,
+          "specificity": 0.9523809523809523
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.8727272727272727,
+          "specificity": 0.993006993006993
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.1941747572815534,
+          "specificity": 0.981994459833795
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.5227272727272727,
+          "specificity": 0.998719590268886
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 1.0,
+          "specificity": 0.9937733499377335
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 1.0,
+          "specificity": 0.8720787207872078
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.3643410852713178,
+          "specificity": 0.9727011494252874
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.9827586206896551,
+          "specificity": 1.0
+        }
+      }
+    },
+    "NNLS refit, pruned at 5%": {
+      "naive_f1": 0.8047503607503607,
+      "balanced": 0.6683983457234691,
+      "per_process": {
+        "CLOCK": {
+          "positives": 804,
+          "recall": 0.8544776119402985,
+          "specificity": 0.9523809523809523
+        },
+        "APOBEC": {
+          "positives": 110,
+          "recall": 0.7363636363636363,
+          "specificity": 0.9986013986013986
+        },
+        "HRD": {
+          "positives": 103,
+          "recall": 0.2621359223300971,
+          "specificity": 0.9418282548476454
+        },
+        "TOBACCO": {
+          "positives": 44,
+          "recall": 0.5454545454545454,
+          "specificity": 0.9884763124199744
+        },
+        "UV": {
+          "positives": 22,
+          "recall": 1.0,
+          "specificity": 0.987546699875467
+        },
+        "MMR": {
+          "positives": 12,
+          "recall": 0.9166666666666666,
+          "specificity": 0.9249692496924969
+        },
+        "ROS": {
+          "positives": 129,
+          "recall": 0.5193798449612403,
+          "specificity": 0.9238505747126436
+        },
+        "SBS17": {
+          "positives": 58,
+          "recall": 0.8793103448275862,
+          "specificity": 1.0
+        }
+      }
+    }
+  },
+  "rl": {
+    "RL learner trained on naive_f1": [
+      {
+        "naive_f1": 0.8430245310245311,
+        "balanced": 0.7457397165253518,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9166666666666666,
+            "specificity": 0.8095238095238095
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8727272727272727,
+            "specificity": 0.9622377622377623
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.6893203883495146,
+            "specificity": 0.889196675900277
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5,
+            "specificity": 0.971830985915493
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 1.0,
+            "specificity": 0.9414694894146949
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 1.0,
+            "specificity": 0.933579335793358
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.7054263565891473,
+            "specificity": 0.8936781609195402
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9655172413793104,
+            "specificity": 0.954367666232073
+          }
+        },
+        "mean_answer_size": 1.7575757575757576,
+        "train_reward_first20": 0.48182903955853185,
+        "train_reward_last20": 0.8691715494791665
+      },
+      {
+        "naive_f1": 0.849112073112073,
+        "balanced": 0.6987298019346839,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9676616915422885,
+            "specificity": 0.8095238095238095
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8363636363636363,
+            "specificity": 0.9664335664335665
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.7378640776699029,
+            "specificity": 0.8698060941828255
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5681818181818182,
+            "specificity": 0.941101152368758
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 1.0,
+            "specificity": 0.9489414694894147
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.6666666666666666,
+            "specificity": 0.9126691266912669
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.7364341085271318,
+            "specificity": 0.9166666666666666
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.8620689655172413,
+            "specificity": 0.9335071707953064
+          }
+        },
+        "mean_answer_size": 1.8606060606060606,
+        "train_reward_first20": 0.46502086997204184,
+        "train_reward_last20": 0.8530059523809521
+      },
+      {
+        "naive_f1": 0.8489408369408369,
+        "balanced": 0.7528529606295957,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9626865671641791,
+            "specificity": 0.8571428571428571
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8636363636363636,
+            "specificity": 0.9174825174825175
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.6990291262135923,
+            "specificity": 0.9210526315789473
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 1.0,
+            "specificity": 0.8847631241997439
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 0.9545454545454546,
+            "specificity": 0.9576587795765878
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.6666666666666666,
+            "specificity": 0.933579335793358
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.6666666666666666,
+            "specificity": 0.9252873563218391
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9310344827586207,
+            "specificity": 0.9556714471968709
+          }
+        },
+        "mean_answer_size": 1.863030303030303,
+        "train_reward_first20": 0.4899851965525793,
+        "train_reward_last20": 0.8583449590773808
+      },
+      {
+        "naive_f1": 0.8338008658008659,
+        "balanced": 0.7332246250293843,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9216417910447762,
+            "specificity": 0.8571428571428571
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8818181818181818,
+            "specificity": 0.9454545454545454
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.7281553398058253,
+            "specificity": 0.8961218836565097
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5227272727272727,
+            "specificity": 0.910371318822023
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 1.0,
+            "specificity": 0.9526774595267746
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.8333333333333334,
+            "specificity": 0.932349323493235
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.6821705426356589,
+            "specificity": 0.9583333333333334
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9655172413793104,
+            "specificity": 0.9230769230769231
+          }
+        },
+        "mean_answer_size": 1.793939393939394,
+        "train_reward_first20": 0.4770905272028318,
+        "train_reward_last20": 0.8464090401785714
+      },
+      {
+        "naive_f1": 0.8592987012987013,
+        "balanced": 0.7183910422762854,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9216417910447762,
+            "specificity": 0.8095238095238095
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8454545454545455,
+            "specificity": 0.9286713286713286
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.7184466019417476,
+            "specificity": 0.9307479224376731
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5227272727272727,
+            "specificity": 0.967989756722151
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 1.0,
+            "specificity": 0.962640099626401
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.75,
+            "specificity": 0.931119311193112
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.7054263565891473,
+            "specificity": 0.9238505747126436
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9310344827586207,
+            "specificity": 0.9465449804432855
+          }
+        },
+        "mean_answer_size": 1.7175757575757575,
+        "train_reward_first20": 0.5021639314461581,
+        "train_reward_last20": 0.8769352988591269
+      }
+    ],
+    "RL learner trained on balanced": [
+      {
+        "naive_f1": 0.864103896103896,
+        "balanced": 0.7930376305870727,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9639303482587065,
+            "specificity": 0.9523809523809523
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8909090909090909,
+            "specificity": 0.9356643356643357
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.6796116504854369,
+            "specificity": 0.9404432132963989
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 1.0,
+            "specificity": 0.8975672215108835
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 1.0,
+            "specificity": 0.9277708592777086
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.8333333333333334,
+            "specificity": 0.9618696186961869
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.6976744186046512,
+            "specificity": 0.9008620689655172
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9137931034482759,
+            "specificity": 0.9687092568448501
+          }
+        },
+        "mean_answer_size": 1.8351515151515152,
+        "train_reward_first20": 0.607832911344814,
+        "train_reward_last20": 0.8420090249204073
+      },
+      {
+        "naive_f1": 0.8256892736892736,
+        "balanced": 0.7729571299980001,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9564676616915423,
+            "specificity": 0.8571428571428571
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8636363636363636,
+            "specificity": 0.9524475524475524
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.7184466019417476,
+            "specificity": 0.8601108033240997
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 1.0,
+            "specificity": 0.8962868117797695
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 0.9545454545454546,
+            "specificity": 0.9576587795765878
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.9166666666666666,
+            "specificity": 0.8880688806888068
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.7596899224806202,
+            "specificity": 0.9123563218390804
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.8620689655172413,
+            "specificity": 0.9530638852672751
+          }
+        },
+        "mean_answer_size": 1.943030303030303,
+        "train_reward_first20": 0.6574184160726145,
+        "train_reward_last20": 0.8087294702840081
+      },
+      {
+        "naive_f1": 0.8822568542568542,
+        "balanced": 0.7403059210987346,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9813432835820896,
+            "specificity": 0.9047619047619048
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8818181818181818,
+            "specificity": 0.9524475524475524
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.6601941747572816,
+            "specificity": 0.9279778393351801
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5227272727272727,
+            "specificity": 0.9193341869398207
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 0.9545454545454546,
+            "specificity": 0.9863013698630136
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.8333333333333334,
+            "specificity": 0.9028290282902829
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.689922480620155,
+            "specificity": 0.9468390804597702
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9482758620689655,
+            "specificity": 0.9582790091264668
+          }
+        },
+        "mean_answer_size": 1.7721212121212122,
+        "train_reward_first20": 0.5793287721485127,
+        "train_reward_last20": 0.7565476850427393
+      },
+      {
+        "naive_f1": 0.8673679653679653,
+        "balanced": 0.7567540394633535,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9614427860696517,
+            "specificity": 0.8571428571428571
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.9090909090909091,
+            "specificity": 0.9440559440559441
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.7378640776699029,
+            "specificity": 0.9016620498614959
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5,
+            "specificity": 0.9743918053777209
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 0.9090909090909091,
+            "specificity": 0.9850560398505604
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.8333333333333334,
+            "specificity": 0.9126691266912669
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.7441860465116279,
+            "specificity": 0.9554597701149425
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 1.0,
+            "specificity": 0.9361147327249022
+          }
+        },
+        "mean_answer_size": 1.76,
+        "train_reward_first20": 0.5091249991478669,
+        "train_reward_last20": 0.6904652001357787
+      },
+      {
+        "naive_f1": 0.8647561327561328,
+        "balanced": 0.7294343194631024,
+        "per_process": {
+          "CLOCK": {
+            "positives": 804,
+            "recall": 0.9651741293532339,
+            "specificity": 0.9047619047619048
+          },
+          "APOBEC": {
+            "positives": 110,
+            "recall": 0.8636363636363636,
+            "specificity": 0.9412587412587412
+          },
+          "HRD": {
+            "positives": 103,
+            "recall": 0.6990291262135923,
+            "specificity": 0.925207756232687
+          },
+          "TOBACCO": {
+            "positives": 44,
+            "recall": 0.5227272727272727,
+            "specificity": 0.9487836107554417
+          },
+          "UV": {
+            "positives": 22,
+            "recall": 0.9545454545454546,
+            "specificity": 0.9638854296388543
+          },
+          "MMR": {
+            "positives": 12,
+            "recall": 0.75,
+            "specificity": 0.8610086100861009
+          },
+          "ROS": {
+            "positives": 129,
+            "recall": 0.751937984496124,
+            "specificity": 0.9008620689655172
+          },
+          "SBS17": {
+            "positives": 58,
+            "recall": 0.9827586206896551,
+            "specificity": 0.9374185136897001
+          }
+        },
+        "mean_answer_size": 1.8751515151515152,
+        "train_reward_first20": 0.5164158659255789,
+        "train_reward_last20": 0.7979390376505823
+      }
+    ]
+  },
+  "rl_settings": {
+    "steps": 400,
+    "batch": 64,
+    "group": 8,
+    "lr": 0.05,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "timing_seconds": {
+    "nnls_test_split": 2.2,
+    "rl_all_runs": 25.1,
+    "total": 40.1
+  }
+}

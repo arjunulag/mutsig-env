@@ -1,0 +1,6 @@
+.venv
+data
+scratch
+results/model_runs
+.pytest_cache
+__pycache__

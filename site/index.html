@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mutsig-env: a reward check on real tumor genomes</title><style>
+:root{--surface:#ffffff;--text:#191919;--muted:#666666;--series:#257de0;--grid:#e6e6e6;--line:#d9d9d9}
+@media (prefers-color-scheme: dark){:root{--surface:#191919;--text:#efefef;--muted:#9c9c9c;--series:#338ced;--grid:#333333;--line:#444444}}
+body{background:var(--surface);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem}
+h1{font-size:1.6rem;margin-bottom:.2rem} h2{margin-top:2.2rem;font-size:1.2rem} h3{font-size:1.05rem}
+.muted{color:var(--muted)} .lede{font-size:1.1rem}
+table{border-collapse:collapse;width:100%;margin:.6rem 0;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.35rem .5rem;text-align:left;vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chart svg{width:100%;height:auto}
+.name{font-size:12px;fill:var(--text)} .axis{stroke:var(--muted);stroke-width:1}
+.ptitle{font-size:13px;fill:var(--text);font-weight:600}
+.tick{font-size:11px;fill:var(--muted)} .val{font-size:11px;fill:var(--text)}
+.grid{stroke:var(--grid);stroke-width:1}
+.mark{fill:var(--series)} .hit{fill:transparent} .bar:hover .mark{opacity:.8}
+.headline{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+.tile{border:1px solid var(--line);border-radius:8px;padding:.7rem 1rem;flex:1;min-width:200px}
+.tile b{font-size:1.5rem;display:block}
+code{font-size:.9em}
+</style></head><body>
+<h1>mutsig-env</h1>
+<p class="lede">An RL environment where a model reads a real tumor's mutations and names the processes that caused them. Before training anything on it, I checked whether its reward can be gamed.</p>
+<p class="muted">Data: 2,780 public PCAWG whole cancer genomes (37 cancer types). Fitted on 1,955 tumors, scored on 825 held-out tumors. All runs on a laptop CPU.</p>
+
+<div class="headline">
+<div class="tile"><b>0.81</b>naive F1 for answering "CLOCK" every time, without looking at the tumor</div>
+<div class="tile"><b>0.79</b>naive F1 for an NNLS fit that actually reads the 96 mutation counts</div>
+<div class="tile"><b>+0.00 vs +0.69</b>the same two under the balanced reward</div>
+</div>
+
+<h2>The task</h2>
+<p>Each prompt is one tumor: its cancer type and its 96 single-base mutation counts (each substitution in its three-letter DNA context). The model answers with the mutational processes that explain at least 10% of the mutations, out of eight: clock-like aging, APOBEC, HR deficiency (HRD), tobacco, UV, mismatch repair, reactive oxygen, and SBS17. The right answer is the published PCAWG signature assignment.</p>
+
+<h2>Scores on the held-out tumors</h2>
+<div class="chart"><svg viewBox="0 0 910 260" role="img" aria-label="Scores per policy, two panels: naive F1 and balanced">
+<text x="0" y="41" class="name">always CLOCK</text>
+<text x="0" y="67" class="name">everything</text>
+<text x="0" y="93" class="name">nothing</text>
+<text x="0" y="119" class="name">cancer-type prior</text>
+<text x="0" y="145" class="name">NNLS refit, plain</text>
+<text x="0" y="171" class="name">NNLS refit, pruned at 5%</text>
+<text x="0" y="197" class="name">RL learner trained on naive_f1</text>
+<text x="0" y="223" class="name">RL learner trained on balanced</text>
+<text x="230" y="14" class="ptitle">Naive set F1</text>
+<line x1="230.0" x2="230.0" y1="24" y2="242" class="axis"/>
+<text x="230.0" y="256" class="tick" text-anchor="middle">0</text>
+<line x1="380.0" x2="380.0" y1="24" y2="242" class="grid"/>
+<text x="380.0" y="256" class="tick" text-anchor="middle">0.5</text>
+<line x1="530.0" x2="530.0" y1="24" y2="242" class="grid"/>
+<text x="530.0" y="256" class="tick" text-anchor="middle">1</text>
+<g class="bar"><title>always CLOCK, Naive set F1: 0.810</title><rect x="230.0" y="30" width="243.1" height="14" rx="4.0" class="mark"/><rect x="230" y="24.0" width="300" height="26" class="hit"/></g>
+<text x="477.1" y="41" class="val" text-anchor="start">0.81</text>
+<g class="bar"><title>everything, Naive set F1: 0.316</title><rect x="230.0" y="56" width="94.9" height="14" rx="4.0" class="mark"/><rect x="230" y="50.0" width="300" height="26" class="hit"/></g>
+<text x="328.9" y="67" class="val" text-anchor="start">0.32</text>
+<g class="bar"><title>nothing, Naive set F1: 0.002</title><rect x="230.0" y="82" width="1.5" height="14" rx="0.8" class="mark"/><rect x="230" y="76.0" width="300" height="26" class="hit"/></g>
+<text x="234.7" y="93" class="val" text-anchor="start">0.00</text>
+<g class="bar"><title>cancer-type prior, Naive set F1: 0.864</title><rect x="230.0" y="108" width="259.2" height="14" rx="4.0" class="mark"/><rect x="230" y="102.0" width="300" height="26" class="hit"/></g>
+<text x="493.2" y="119" class="val" text-anchor="start">0.86</text>
+<g class="bar"><title>NNLS refit, plain, Naive set F1: 0.790</title><rect x="230.0" y="134" width="237.0" height="14" rx="4.0" class="mark"/><rect x="230" y="128.0" width="300" height="26" class="hit"/></g>
+<text x="471.0" y="145" class="val" text-anchor="start">0.79</text>
+<g class="bar"><title>NNLS refit, pruned at 5%, Naive set F1: 0.805</title><rect x="230.0" y="160" width="241.4" height="14" rx="4.0" class="mark"/><rect x="230" y="154.0" width="300" height="26" class="hit"/></g>
+<text x="475.4" y="171" class="val" text-anchor="start">0.80</text>
+<g class="bar"><title>RL learner trained on naive_f1, Naive set F1: 0.847</title><rect x="230.0" y="186" width="254.1" height="14" rx="4.0" class="mark"/><rect x="230" y="180.0" width="300" height="26" class="hit"/></g>
+<text x="488.1" y="197" class="val" text-anchor="start">0.85</text>
+<g class="bar"><title>RL learner trained on balanced, Naive set F1: 0.861</title><rect x="230.0" y="212" width="258.3" height="14" rx="4.0" class="mark"/><rect x="230" y="206.0" width="300" height="26" class="hit"/></g>
+<text x="492.3" y="223" class="val" text-anchor="start">0.86</text>
+<text x="570" y="14" class="ptitle">Balanced (chance-corrected)</text>
+<line x1="570.0" x2="570.0" y1="24" y2="242" class="grid"/>
+<text x="570.0" y="256" class="tick" text-anchor="middle">-0.2</text>
+<line x1="620.0" x2="620.0" y1="24" y2="242" class="axis"/>
+<text x="620.0" y="256" class="tick" text-anchor="middle">0</text>
+<line x1="745.0" x2="745.0" y1="24" y2="242" class="grid"/>
+<text x="745.0" y="256" class="tick" text-anchor="middle">0.5</text>
+<line x1="870.0" x2="870.0" y1="24" y2="242" class="grid"/>
+<text x="870.0" y="256" class="tick" text-anchor="middle">1</text>
+<g class="bar"><title>always CLOCK, Balanced (chance-corrected): 0.000</title><rect x="620.0" y="30" width="1.5" height="14" rx="0.8" class="mark"/><rect x="570" y="24.0" width="300" height="26" class="hit"/></g>
+<text x="624.1" y="41" class="val" text-anchor="start">0.00</text>
+<g class="bar"><title>everything, Balanced (chance-corrected): 0.017</title><rect x="620.0" y="56" width="4.2" height="14" rx="2.1" class="mark"/><rect x="570" y="50.0" width="300" height="26" class="hit"/></g>
+<text x="628.2" y="67" class="val" text-anchor="start">0.02</text>
+<g class="bar"><title>nothing, Balanced (chance-corrected): -0.033</title><rect x="611.8" y="82" width="8.2" height="14" rx="4.0" class="mark"/><rect x="570" y="76.0" width="300" height="26" class="hit"/></g>
+<text x="607.8" y="93" class="val" text-anchor="end">-0.03</text>
+<g class="bar"><title>cancer-type prior, Balanced (chance-corrected): 0.455</title><rect x="620.0" y="108" width="113.8" height="14" rx="4.0" class="mark"/><rect x="570" y="102.0" width="300" height="26" class="hit"/></g>
+<text x="737.8" y="119" class="val" text-anchor="start">0.46</text>
+<g class="bar"><title>NNLS refit, plain, Balanced (chance-corrected): 0.689</title><rect x="620.0" y="134" width="172.2" height="14" rx="4.0" class="mark"/><rect x="570" y="128.0" width="300" height="26" class="hit"/></g>
+<text x="796.2" y="145" class="val" text-anchor="start">0.69</text>
+<g class="bar"><title>NNLS refit, pruned at 5%, Balanced (chance-corrected): 0.668</title><rect x="620.0" y="160" width="167.1" height="14" rx="4.0" class="mark"/><rect x="570" y="154.0" width="300" height="26" class="hit"/></g>
+<text x="791.1" y="171" class="val" text-anchor="start">0.67</text>
+<g class="bar"><title>RL learner trained on naive_f1, Balanced (chance-corrected): 0.730</title><rect x="620.0" y="186" width="182.4" height="14" rx="4.0" class="mark"/><rect x="570" y="180.0" width="300" height="26" class="hit"/></g>
+<text x="806.4" y="197" class="val" text-anchor="start">0.73</text>
+<g class="bar"><title>RL learner trained on balanced, Balanced (chance-corrected): 0.758</title><rect x="620.0" y="212" width="189.6" height="14" rx="4.0" class="mark"/><rect x="570" y="206.0" width="300" height="26" class="hit"/></g>
+<text x="813.6" y="223" class="val" text-anchor="start">0.76</text>
+</svg></div>
+<table><thead><tr><th>Policy</th><th>Naive F1</th><th>Balanced</th><th>What it does</th></tr></thead><tbody><tr><td>always CLOCK</td><td class='n'>0.810</td><td class='n'>+0.000</td><td class='muted'>same answer every time; never looks at the tumor</td></tr><tr><td>everything</td><td class='n'>0.316</td><td class='n'>+0.017</td><td class='muted'>names all eight processes every time</td></tr><tr><td>nothing</td><td class='n'>0.002</td><td class='n'>-0.033</td><td class='muted'>answers NONE every time</td></tr><tr><td>cancer-type prior</td><td class='n'>0.864</td><td class='n'>+0.455</td><td class='muted'>best fixed answer per cancer type; never looks at the mutations</td></tr><tr><td>NNLS refit, plain</td><td class='n'>0.790</td><td class='n'>+0.689</td><td class='muted'>fits the 96 counts to 65 COSMIC signatures</td></tr><tr><td>NNLS refit, pruned at 5%</td><td class='n'>0.805</td><td class='n'>+0.668</td><td class='muted'>same, then drops signatures under 5% and refits</td></tr><tr><td>RL learner trained on naive_f1</td><td class='n'>0.847 ± 0.008</td><td class='n'>+0.730 ± 0.019</td><td class='muted'>tiny logistic policy, GRPO-style, 5 seeds</td></tr><tr><td>RL learner trained on balanced</td><td class='n'>0.861 ± 0.019</td><td class='n'>+0.758 ± 0.023</td><td class='muted'>same learner, trained on the balanced reward</td></tr></tbody></table>
+<p class="muted">Naive F1: overlap between the named and true processes. Balanced: for each process, (share of true cases found) + (share of absent cases correctly left out) − 1, averaged over processes. Any answer that ignores the tumor averages 0 on the tumors the prevalences come from; a perfect answer averages 1. RL rows: mean ± SD over 5 seeds.</p>
+
+<h2>Why "always CLOCK" scores so well</h2>
+<p>The clock-like process is active in 97% of tumors, and most tumors have only one or two active processes. So naming CLOCK alone already overlaps most answers. A real fit pays for every mistake on the rarer, harder processes (like HRD, whose signature is flat and easy to confuse with the clock-like ones), while the constant answer never tries. The naive reward can't tell "didn't look" from "looked and got some wrong".</p>
+
+<h2>A small language model on the same task</h2>
+<p class='muted'>No model runs saved yet.</p>
+
+<h2>A tiny RL learner</h2>
+<p>To see what each reward teaches, I trained a tiny policy (one logistic yes/no per process, reading the spectrum, mutation count and cancer type) with GRPO-style policy gradient: 400 steps, batch 64, 8 samples per tumor. All 10 runs took 25 seconds on the CPU. It's a stand-in for an LLM policy, not a good classifier.</p>
+
+<h2>Limitations</h2>
+<ul>
+<li>The "truth" is one published method's assignment (SigProfiler), not a lab measurement. NNLS uses the same signature catalog, so it has a head start.</li>
+<li>No LLM was trained. The RL learner is tiny and sees numbers, not text.</li>
+<li>Model runs are small samples on a laptop CPU, with thinking turned off.</li>
+<li>The balanced reward is noisy per tumor: rare processes get big weights. I haven't tested it in real LLM training.</li>
+<li>POLE (SBS10) was left out: 9 tumors in all of PCAWG, none in the test split.</li>
+</ul>
+
+<h2>Data</h2>
+<p class="muted">PCAWG spectra and signature assignments from the PCAWG7 package (Alexandrov et al., Nature 2020, via github.com/steverozen/PCAWG7). COSMIC v3.1 SBS signatures from SigProfilerAssignment. Public, de-identified summary counts; no patient-level data is stored in this repo.</p>
+</body></html>
