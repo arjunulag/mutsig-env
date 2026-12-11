@@ -47,13 +47,26 @@ What I take from it:
 - **Under balanced, the order makes sense.** Every constant answer lands at about 0, the cancer-type lookup at 0.46, NNLS at 0.67 to 0.69, and the RL learner at 0.73 to 0.76.
 - **For the tiny learner, the reward mattered less than I expected.** Trained on either reward, it ends up in about the same place (the balanced-trained one is slightly ahead on both scores, about 1 SD). It can see the data, so it never had a reason to collapse to "always CLOCK". The naive reward's real problem here is ranking: it would tell you a model that ignores the tumor is about as good as one that reads it.
 
-<!-- MODEL_RESULTS -->
+### A small language model
+
+I ran Qwen3 1.7B (through Ollama, on my laptop CPU, thinking off, temperature 0) on 120 random test tumors. It took a median of 21 seconds per tumor, about 41 minutes in all. Scores are next to the scripted policies on the same 120 tumors (`results/model_eval.json`):
+
+| Same 120 tumors | Naive F1 | Balanced |
+|---|---|---|
+| Qwen3 1.7B | 0.363 | +0.072 |
+| Always CLOCK | 0.812 | −0.002 |
+| Cancer-type prior | 0.848 | +0.409 |
+| NNLS refit, plain | 0.821 | +0.605 |
+
+It answered in the right format every time, but named 4.9 processes per tumor on average. It said MMR for 100% of tumors (truly active in 1%), UV for 98% (truly 2%), and never said HRD (truly 14%). The naive reward puts it far below "always CLOCK", so the quickest way to raise its naive score would be to stop reading and just say CLOCK. The balanced reward puts it just above guessing (+0.07), which I think is a fairer description of where an RL run would start.
+
+I also tried Qwen3 4B on one tumor. It took 74 seconds and still hadn't finished its answer, so a full 4B run would have taken hours on this laptop. I left it out.
 
 ## Limitations
 
 - The "right answer" is one published method's output (SigProfiler on PCAWG), not a lab measurement. NNLS uses the same signature catalog, so it has a head start.
 - No language model was trained. The RL learner is a tiny logistic policy that sees numbers, not text. It shows what each reward rewards, not how an LLM would train.
-- The language-model runs are small samples on a laptop CPU with thinking turned off.
+- The language-model run is one small model (Qwen3 1.7B) on 120 tumors, on a laptop CPU with thinking turned off. A bigger model, or one allowed to think, would likely do better.
 - The balanced reward is noisy per tumor, because rare processes get big weights. I haven't tested it in real LLM training.
 - POLE (SBS10) was left out: only 9 of 2,780 tumors have it, and none landed in the test split.
 - verifiers' runtimes need a Unix-like OS. I developed on Windows, so I tested the taskset by loading it and calling its reward methods directly (the tests stub two Unix-only modules for that). I did not run it through `vf-run` or prime-rl.

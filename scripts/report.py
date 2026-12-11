@@ -123,8 +123,9 @@ def model_section(models):
         parts.append(
             f"<h3>{html.escape(name)}: {mm['tumors']} test tumors</h3>"
             f"<p>Answered in the right format: {mm['answered']} of {mm['tumors']}. "
-            f"Average {mm['mean_seconds']:.0f} s per tumor on a laptop CPU "
-            f"({mm['total_minutes']:.0f} min total). Up to {mm['max_tokens']} output tokens, thinking off.</p>"
+            f"Median {mm['median_seconds']:.0f} s per tumor on a laptop CPU "
+            f"({mm['total_minutes_excluding_those']:.0f} min total, not counting {mm['calls_over_5_min']} calls that spanned the laptop being paused). "
+            f"Up to {mm['max_tokens']} output tokens, thinking off.</p>"
             f"<table><thead><tr><th>Same tumors</th><th>Naive F1</th><th>Balanced</th></tr></thead><tbody>{trs}</tbody></table>"
             f"<p class='muted'>How often it named each process: {html.escape(calls)}.</p>"
         )

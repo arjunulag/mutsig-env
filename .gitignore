@@ -7,3 +7,6 @@ data/
 scratch/
 outputs/
 .vercel
+
+.vercel
+.env*

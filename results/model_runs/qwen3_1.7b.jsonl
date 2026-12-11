@@ -1,0 +1,120 @@
+{"tumor": "Panc-Endocrine::SP117228", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 15.6, "prompt_tokens": 1098, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Panc-AdenoCA::SP125723", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 23.4, "prompt_tokens": 1113, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-Medullo::SP78822", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 21.3, "prompt_tokens": 1097, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP116379", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 23.3, "prompt_tokens": 1127, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP111146", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 18.1, "prompt_tokens": 1101, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lung-SCC::SP58326", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 21.9, "prompt_tokens": 1232, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Biliary-AdenoCA::SP117775", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 26.1, "prompt_tokens": 1159, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP6673", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 25.8, "prompt_tokens": 1193, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "CNS-PiloAstro::SP79249", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 19.0, "prompt_tokens": 1024, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP117032", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 22.3, "prompt_tokens": 1097, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP107097", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 23.1, "prompt_tokens": 1149, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP111040", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 25.3, "prompt_tokens": 1166, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112891", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 23.0, "prompt_tokens": 1104, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP6115", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 24.7, "prompt_tokens": 1101, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Bone-Osteosarc::SP116523", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 26.2, "prompt_tokens": 1109, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP59388", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 21.2, "prompt_tokens": 1112, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Head-SCC::SP31790", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 22.8, "prompt_tokens": 1135, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP109649", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 21.0, "prompt_tokens": 1083, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Myeloid-MPN::SP116804", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 18.9, "prompt_tokens": 1074, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP111091", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, SBS17</answer>", "seconds": 24.8, "prompt_tokens": 1212, "output_tokens": 18, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP99101", "model": "qwen3:1.7b", "reply": "<answer>UV, MMR, ROS</answer>", "seconds": 21.4, "prompt_tokens": 1136, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP98887", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 27.6, "prompt_tokens": 1174, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP111029", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS, SBS17</answer>", "seconds": 22.0, "prompt_tokens": 1130, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Lymph-CLL::SP116738", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 26.0, "prompt_tokens": 1080, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP116249", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 17.0, "prompt_tokens": 1022, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP84962", "model": "qwen3:1.7b", "reply": "<answer>UV, MMR, ROS</answer>", "seconds": 24.0, "prompt_tokens": 1141, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP84086", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS, SBS17</answer>", "seconds": 22.9, "prompt_tokens": 1131, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "CNS-GBM::SP23622", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 27.3, "prompt_tokens": 1112, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "CNS-GBM::SP26439", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 20.3, "prompt_tokens": 1117, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP59396", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 19.9, "prompt_tokens": 1087, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-Medullo::SP78820", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 19.7, "prompt_tokens": 1070, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112887", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 20.0, "prompt_tokens": 1108, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Bladder-TCC::SP1724", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 23.5, "prompt_tokens": 1134, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP84858", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 24.8, "prompt_tokens": 1166, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Bone-Osteosarc::SP116434", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 19.1, "prompt_tokens": 1028, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Lung-SCC::SP57538", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 21.0, "prompt_tokens": 1213, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Skin-Melanoma::SP104530", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 23.6, "prompt_tokens": 1205, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP111027", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS, SBS17</answer>", "seconds": 22.0, "prompt_tokens": 1132, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP111170", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 23.1, "prompt_tokens": 1201, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Ovary-AdenoCA::SP63546", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, MMR, ROS</answer>", "seconds": 22.4, "prompt_tokens": 1160, "output_tokens": 18, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP98967", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 24.9, "prompt_tokens": 1133, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Skin-Melanoma::SP124441", "model": "qwen3:1.7b", "reply": "<answer>UV, MMR, ROS</answer>", "seconds": 24.9, "prompt_tokens": 1161, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP112138", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 22.7, "prompt_tokens": 1134, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP59364", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 23.4, "prompt_tokens": 1156, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lung-AdenoCA::SP50412", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 21.6, "prompt_tokens": 1089, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP59276", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 24.9, "prompt_tokens": 1098, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-DCIS::SP2143", "model": "qwen3:1.7b", "reply": "<answer>UV, MMR, ROS</answer>", "seconds": 14.6, "prompt_tokens": 1092, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Kidney-ChRCC::SP123846", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 20.1, "prompt_tokens": 1092, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Panc-Endocrine::SP135455", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 2523.8, "prompt_tokens": 1135, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Kidney-ChRCC::SP123969", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 15.5, "prompt_tokens": 1089, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP116694", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 26.4, "prompt_tokens": 1168, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Bone-Benign::SP116553", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 29.3, "prompt_tokens": 1042, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Lung-SCC::SP56566", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 19.0, "prompt_tokens": 1174, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112865", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 8220.0, "prompt_tokens": 1107, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-PiloAstro::SP79327", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 24.1, "prompt_tokens": 1020, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "CNS-Oligo::SP47708", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 29.1, "prompt_tokens": 1086, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP107119", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 22.1, "prompt_tokens": 1167, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Bone-Epith::SP116424", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 24.9, "prompt_tokens": 1049, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP98092", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 25.5, "prompt_tokens": 1141, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-GBM::SP24708", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 23.6, "prompt_tokens": 1131, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Biliary-AdenoCA::SP99341", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 21.2, "prompt_tokens": 1111, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP114943", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 25.8, "prompt_tokens": 1136, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Thy-AdenoCA::SP85623", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 20.8, "prompt_tokens": 1053, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-Medullo::SP107459", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 18.0, "prompt_tokens": 1036, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP117113", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 19.6, "prompt_tokens": 1083, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Panc-AdenoCA::SP70178", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 17.8, "prompt_tokens": 1121, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Breast-DCIS::SP124201", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 15.8, "prompt_tokens": 1090, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP113001", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 16.3, "prompt_tokens": 1090, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112923", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 16.7, "prompt_tokens": 1107, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-Medullo::SP78824", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 18.6, "prompt_tokens": 1032, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Panc-AdenoCA::SP117949", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 18.2, "prompt_tokens": 1138, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-LobularCA::SP2781", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 20.0, "prompt_tokens": 1101, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Skin-Melanoma::SP124273", "model": "qwen3:1.7b", "reply": "<answer>UV, ROS, MMR</answer>", "seconds": 19.6, "prompt_tokens": 1135, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP8157", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 21.3, "prompt_tokens": 1114, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP112186", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 22.4, "prompt_tokens": 1165, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Skin-Melanoma::SP113197", "model": "qwen3:1.7b", "reply": "<answer>UV, MMR, ROS</answer>", "seconds": 20.0, "prompt_tokens": 1117, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Lymph-CLL::SP115097", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 16.4, "prompt_tokens": 1087, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP79998", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 19.6, "prompt_tokens": 1024, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Ovary-AdenoCA::SP101576", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 23.8, "prompt_tokens": 1164, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP135310", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, SBS17</answer>", "seconds": 16.8, "prompt_tokens": 1021, "output_tokens": 18, "max_tokens": 200}
+{"tumor": "SoftTissue-Leiomyo::SP122412", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 20.1, "prompt_tokens": 1114, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Panc-AdenoCA::SP108123", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 19.8, "prompt_tokens": 1127, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP59412", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 20.3, "prompt_tokens": 1171, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112951", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 20.2, "prompt_tokens": 1041, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP4557", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 19.6, "prompt_tokens": 1123, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-CLL::SP116748", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 21.6, "prompt_tokens": 1108, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Kidney-RCC::SP102989", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 19.7, "prompt_tokens": 1141, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Lung-SCC::SP57669", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 21.4, "prompt_tokens": 1222, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP99125", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 20.1, "prompt_tokens": 1168, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP5473", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 18.0, "prompt_tokens": 1130, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Lung-SCC::SP56569", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 17.3, "prompt_tokens": 1208, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Lymph-BNHL::SP116648", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 19.4, "prompt_tokens": 1197, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Kidney-RCC::SP102897", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, TOBACCO, UV, MMR, ROS</answer>", "seconds": 18.6, "prompt_tokens": 1180, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP116377", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 20.9, "prompt_tokens": 1155, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Uterus-AdenoCA::SP92268", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 19.1, "prompt_tokens": 1116, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Lymph-CLL::SP13379", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 20.5, "prompt_tokens": 1092, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Kidney-RCC::SP109470", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 19.8, "prompt_tokens": 1141, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP114944", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 21.5, "prompt_tokens": 1148, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "CNS-PiloAstro::SP79267", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 20.1, "prompt_tokens": 1027, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Skin-Melanoma::SP83083", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS</answer>", "seconds": 20.9, "prompt_tokens": 1175, "output_tokens": 15, "max_tokens": 200}
+{"tumor": "Panc-AdenoCA::SP117643", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 30.6, "prompt_tokens": 1187, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Bone-Osteosarc::SP116431", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 23.8, "prompt_tokens": 1152, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP116280", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 22.5, "prompt_tokens": 1114, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP2357", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 22.6, "prompt_tokens": 1163, "output_tokens": 30, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112895", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 11752.4, "prompt_tokens": 1101, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Breast-AdenoCA::SP117538", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 24.2, "prompt_tokens": 1158, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "CNS-PiloAstro::SP79431", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR</answer>", "seconds": 28.9, "prompt_tokens": 1021, "output_tokens": 13, "max_tokens": 200}
+{"tumor": "Ovary-AdenoCA::SP67428", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 20.5, "prompt_tokens": 1141, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP114974", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS, SBS17</answer>", "seconds": 22.6, "prompt_tokens": 1132, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "CNS-GBM::SP29697", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 19.0, "prompt_tokens": 1103, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP85251", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS, SBS17</answer>", "seconds": 16.9, "prompt_tokens": 1138, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP112995", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 15.5, "prompt_tokens": 1100, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Liver-HCC::SP50111", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR</answer>", "seconds": 17.3, "prompt_tokens": 1153, "output_tokens": 16, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP105018", "model": "qwen3:1.7b", "reply": "<answer>TOBACCO, UV, MMR, ROS</answer>", "seconds": 17.9, "prompt_tokens": 1228, "output_tokens": 18, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP135188", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, UV, MMR, ROS, SBS17</answer>", "seconds": 16.1, "prompt_tokens": 1148, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Prost-AdenoCA::SP114932", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 17.4, "prompt_tokens": 1115, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Eso-AdenoCA::SP110863", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, MMR, SBS17</answer>", "seconds": 17.9, "prompt_tokens": 1185, "output_tokens": 21, "max_tokens": 200}
+{"tumor": "Bone-Osteosarc::SP116453", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, UV, MMR, ROS</answer>", "seconds": 19.3, "prompt_tokens": 1105, "output_tokens": 20, "max_tokens": 200}
+{"tumor": "Lymph-CLL::SP13399", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS</answer>", "seconds": 17.7, "prompt_tokens": 1101, "output_tokens": 25, "max_tokens": 200}
+{"tumor": "Stomach-AdenoCA::SP135278", "model": "qwen3:1.7b", "reply": "<answer>CLOCK, APOBEC, TOBACCO, UV, MMR, ROS, SBS17</answer>", "seconds": 16.7, "prompt_tokens": 1113, "output_tokens": 30, "max_tokens": 200}

@@ -4,7 +4,6 @@ Each reply is saved to results/model_runs/<model>.jsonl as soon as it arrives, s
 run can be stopped and resumed. Then score it with scripts/summarize_models.py.
 
     python scripts/eval_ollama.py qwen3:1.7b 120
-    python scripts/eval_ollama.py qwen3:4b 30 --max-tokens 400
 """
 
 import argparse

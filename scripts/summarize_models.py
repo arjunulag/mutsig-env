@@ -41,8 +41,13 @@ def main():
             {
                 "tumors": len(rows),
                 "answered": len(answered),
-                "mean_seconds": float(np.mean([r["seconds"] for r in rows])),
-                "total_minutes": float(np.sum([r["seconds"] for r in rows]) / 60),
+                # Wall-clock per call. A few calls span times the laptop was paused or
+                # asleep, so report the median and count calls over 5 minutes separately.
+                "median_seconds": float(np.median([r["seconds"] for r in rows])),
+                "calls_over_5_min": int(sum(r["seconds"] > 300 for r in rows)),
+                "total_minutes_excluding_those": float(
+                    sum(r["seconds"] for r in rows if r["seconds"] <= 300) / 60
+                ),
                 "max_tokens": rows[0]["max_tokens"],
                 "mean_answer_size": float(np.mean([len(p) for p in answered])) if answered else None,
                 "call_rate": {k: float(np.mean([k in p for p in answered])) if answered else None for k in NAMES},

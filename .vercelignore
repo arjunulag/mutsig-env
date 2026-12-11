@@ -4,3 +4,5 @@ scratch
 results/model_runs
 .pytest_cache
 __pycache__
+.env*
+.vercel
