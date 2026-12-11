@@ -14,7 +14,7 @@ The first thing I tried was the obvious reward: give credit for overlap with the
 - **Two rewards.**
   - `naive_f1`: overlap (F1) between the named and true processes.
   - `balanced`: for each process, (share of true cases found) + (share of absent cases correctly left out) − 1, averaged over processes. This is called informedness. Any answer that ignores the tumor averages 0. A perfect answer averages 1.
-- **It's a [verifiers](https://github.com/PrimeIntellect-ai/verifiers) environment.** `MutSigTaskset` loads the tasks, and the reward is a plain Python function on the final reply, so it needs no sandbox.
+- **It's a [verifiers](https://pypi.org/project/verifiers/) environment.** `MutSigTaskset` loads the tasks, and the reward is a plain Python function on the final reply, so it needs no sandbox.
 - **An audit.** I score answers that never look at the tumor, answers that only look at the cancer type, a real signature fit (NNLS), a tiny RL learner trained on each reward, and a small local language model.
 
 ## How it works
